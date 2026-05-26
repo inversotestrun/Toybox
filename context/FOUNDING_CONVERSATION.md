@@ -1,3 +1,30 @@
+# FOUNDING_CONVERSATION.md
+
+> **Role for LLMs:** Historical context. This is the original chat transcript that produced the Toybox After Dark game concept and AI automation plan. It captures the user's intent, priorities, and thinking process.
+>
+> **When to read:** When you need to understand *why* a decision was made, or when the user references "the original chat" or "what we talked about before."
+>
+> **NOT the source of truth for:** Anything normative. If this file conflicts with `../PROJECT_BLUEPRINT.md`, the blueprint wins. This is history, not specification.
+
+---
+
+## Status
+
+This is the raw chat log preserved exactly as it was. It predates the PROJECT_BLUEPRINT.md restructuring. Key context it provides:
+
+1. The user's original intent: a unique Roblox survival horror game with toy transformations
+2. The "Don't Wake the Kid" concept as the core identity
+3. The decision to use AI agents for production acceleration
+4. The two-month timeline constraint
+5. The preference for modern UI, clean movement, and mobile-first design
+6. The explicit desire to avoid scope creep, spaghetti code, and pay-to-win
+
+The blueprint consolidated and restructured all of this into a shippable plan.
+
+---
+
+<!-- Original chat transcript preserved below -->
+
 I’ll package the full A–Z blueprint into a clean Markdown document with headings, sections, and a launch/MVP build plan.
 
 Thought for a few seconds

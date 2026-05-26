@@ -1,3 +1,28 @@
+# ORIGINAL_GAME_VISION.md
+
+> **Role for LLMs:** Creative context. This is the full-scope game concept for Toybox After Dark — the complete long-term vision including all toy forms, all minigames, Cursed Toy mode, seasonal content, and expansion ideas. The current MVP (defined in `../PROJECT_BLUEPRINT.md`) is a small subset of this vision.
+>
+> **When to read:** When making creative decisions, naming things, choosing themes, designing Later Expansion features, or understanding the intended player fantasy.
+>
+> **NOT the source of truth for:** Architecture, file structure, networking, scope decisions, or what to build in the current 8-week sprint. For those, use `../PROJECT_BLUEPRINT.md` and `../docs/`.
+
+---
+
+## Status
+
+This document was the **original game design document** created before the project was restructured into a wave-survival MVP. It describes a much larger game (4 toy forms at launch, 12+ minigames, Cursed Toy social-deduction, seasonal events, multiple maps, etc.).
+
+The PROJECT_BLUEPRINT.md resolved the scope conflict by:
+- Keeping the **identity and theme** (Toybox After Dark, giant bedroom, tiny toys, Sleep Meter, Don't Wake the Kid)
+- Restructuring gameplay around a **wave-survival skeleton** (not multi-minigame party game)
+- Pushing all multi-minigame content, Cursed Toy mode, mastery, shop, and additional toy classes to **Later Expansion**
+
+**Everything below remains valid as creative direction for the long-term product.** It is NOT what gets built in the 8-week prototype.
+
+---
+
+<!-- Original content preserved below, unmodified except for this header -->
+
 # Toybox After Dark
 
 ## Tagline
